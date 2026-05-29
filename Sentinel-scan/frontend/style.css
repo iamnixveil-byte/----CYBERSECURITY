@@ -23,21 +23,17 @@ p{} */
                             /* <!-- NAVBAR SECTION --> */
 .navbar_container{
     display: grid;
-    height: 6vh;
+    height: 15vh;
     grid-template-columns: 1fr 1fr;
     align-items: center;
-    /* width: 100%; */
-    background: white;
-
-    padding: 0 30px;
+    width: 100%;
+    background: rgb(255, 255, 255);
+    
+    /* padding: 0 30px; */
 }
 .navbar_container ul{
     display: flex;
-    background: transparent;
-    border-bottom-right-radius: 30px;
-    padding: 25px 30px;
-    border-top-left-radius: 30px;
-    box-shadow: 4px 2px 7px black;
+
     justify-self: left;
     /* align-items: center; */
     /* gap: 30px; */
@@ -64,14 +60,16 @@ p{} */
     gap: 10px;
 }
 
-.navbar_container_user_sect_login_btn, .navbar_container_user_sect_signin_btn {
-    background: transparent;
+.navbar_container_user_sect_login_btn{
+    /* background: blur(10px) rgba(52, 51, 51, 0.5); */
+    background:conic-gradient(from top 30deg at 50% 50%, rgba(221, 208, 208, 0.425) 0deg, rgba(196, 41, 41, 0.5) 360deg);
     border: none;
     text-transform: capitalize;
-    font-size: 15px;
-    border-radius: 8px;
+    font-size: 13px;
+    border-radius: 15px;
+    border: 1px solid rgba(0, 0, 0, 0.425);
     padding: 8px 12px;
-    box-shadow: 1px 1px 7px rgba(0, 0, 0, 0.425);
+    /* box-shadow: 1px 1px 7px rgba(0, 0, 0, 0.425); */
     transition: background 0.5s ease-in-out;
     transition: color 0.5s ease-in-out;
 }
@@ -82,7 +80,7 @@ p{} */
     color: white;
 }
 .navbar_container_user_sect_login_btn:hover , .navbar_container_user_sect_signin_btn:hover {
-    background:rgba(0, 0, 0, 0.306) ;
+    background:linear-gradient(90deg, rgba(0, 0, 0, 0.425) 0%, rgba(52, 51, 51, 0.5) 100%);
 }
 
 
@@ -94,25 +92,4 @@ p{} */
 
 
                          /* <!-- HERO SECTION --> */
-/* 
-.hero_section_cont{
-    width: 100%;
-    height: 100%;
-    display: grid;
-    padding: 30px 20px;
-    grid-template-columns: 1fr 1fr;
-}
 
-.hero_section_cont_left_sect{
-    width: 50vw;
-    background-color: blue;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-.hero_section_cont_left_sect_Bar1{
-    background-color: rgba(81, 77, 77, 0.249);
-    padding: 8px 10px;
-    po
-}
- */
